@@ -5,19 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Світлана Володимирівна Витупоренко — практичний психолог, Одеса</title>
 <meta name="description" content="Світлана Володимирівна Витупоренко — практичний психолог в Одесі. Психологічна підтримка підлітків від 13 років, молоді та дорослих. Стаж понад 20 років.">
+<meta name="theme-color" content="#F4EEE3">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Світлана Володимирівна Витупоренко — практичний психолог">
 <meta property="og:description" content="Підтримка підлітків від 13 років, молоді та дорослих. Тривога, вигорання, сімейні кризи, профорієнтація. Одеса.">
 <meta property="og:image" content="assets/svitlana.jpg">
 <meta property="og:locale" content="uk_UA">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232f4a3e'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%23f6efe6' font-family='Georgia,serif'%3E%D0%A1%D0%92%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2315352B'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23E8B48C' stroke-opacity='.6'/%3E%3Ctext x='32' y='41' font-size='23' text-anchor='middle' fill='%23F7F0E4' font-family='Georgia,serif'%3E%D0%A1%D0%92%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;600;700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Світлана Володимирівна Витупоренко","jobTitle":"Психолог","description":"Практичний психолог. Психологічна підтримка підлітків від 13 років, молоді та дорослих. Стаж понад 20 років.","address":{"@type":"PostalAddress","addressLocality":"Одеса","streetAddress":"вул. Ак. Корольова, 72а","addressCountry":"UA"},"worksFor":{"@type":"Organization","name":"Амбулаторія сімейного доктора","url":"https://homedoctor.com.ua/ru/vitopurenko-svitlana/"}}
+{"@context":"https://schema.org","@type":"Person","name":"Світлана Володимирівна Витупоренко","jobTitle":"Психолог","telephone":"+380965565431","description":"Практичний психолог. Психологічна підтримка підлітків від 13 років, молоді та дорослих. Стаж понад 20 років.","address":{"@type":"PostalAddress","addressLocality":"Одеса","streetAddress":"вул. Ак. Корольова, 72а","addressCountry":"UA"},"worksFor":{"@type":"Organization","name":"Амбулаторія сімейного доктора","url":"https://homedoctor.com.ua/ru/vitopurenko-svitlana/"}}
 </script>
 </head>
 <body>
@@ -38,6 +39,7 @@
       <a href="#help" data-i18n="nav_help">Допомога</a>
       <a href="#approach" data-i18n="nav_approach">Підхід</a>
       <a href="#education" data-i18n="nav_education">Освіта</a>
+      <a href="booking.html" data-i18n="nav_booking">Запис</a>
       <a href="#contacts" data-i18n="nav_contacts">Контакти</a>
     </nav>
 
@@ -46,7 +48,7 @@
         <button type="button" class="lang-switch__btn is-active" data-lang-set="uk" aria-pressed="true">UA</button>
         <button type="button" class="lang-switch__btn" data-lang-set="he" aria-pressed="false">עברית</button>
       </div>
-      <a class="btn btn--primary btn--sm" href="#contacts" data-i18n="cta_book">Записатися</a>
+      <a class="btn btn--primary btn--sm header__cta" href="booking.html" data-i18n="cta_book">Записатися</a>
       <button type="button" class="burger" id="burger" aria-label="Меню" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -58,18 +60,29 @@
     <a href="#approach" data-i18n="nav_approach">Підхід</a>
     <a href="#education" data-i18n="nav_education">Освіта</a>
     <a href="#contacts" data-i18n="nav_contacts">Контакти</a>
+    <a class="btn btn--primary nav__cta" href="booking.html" data-i18n="cta_book_long">Записатися на прийом</a>
+    <div class="nav__channels">
+      <a class="channel-btn channel-btn--sm" href="tel:+380965565431"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.2 3.5h3.1l1.6 4-2 1.3a11 11 0 0 0 4.6 4.6l1.3-2 4 1.6v3.1a1.9 1.9 0 0 1-2 1.9A15.9 15.9 0 0 1 4.3 5.5a1.9 1.9 0 0 1 1.9-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span data-i18n="channel_phone">Телефон</span></a>
+      <a class="channel-btn channel-btn--sm" href="https://t.me/VSV977" target="_blank" rel="noopener"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M21.2 3.4 2.8 10.7c-.7.3-.7 1.3.1 1.6l4.6 1.6 1.7 5.2c.2.7 1.1.8 1.5.3l2.5-2.8 4.6 3.4c.6.4 1.4.1 1.6-.6l3-14.5c.2-.9-.4-1.6-1.2-1.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.5 13.9 21.2 3.4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span data-i18n="channel_telegram">Telegram</span></a>
+      <a class="channel-btn channel-btn--sm" href="https://wa.me/380965565431" target="_blank" rel="noopener"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.6a8.4 8.4 0 0 0-7.3 12.6L3.5 20.5l4.4-1.2A8.4 8.4 0 1 0 12 3.6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.3 8.4h1.5l.7 1.9-1 .7a6 6 0 0 0 2.5 2.5l.7-1 1.9.7v1.5c0 .5-.5.9-1 .9a7.4 7.4 0 0 1-6.2-6.2c0-.5.4-1 .9-1Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span><span data-i18n="channel_whatsapp">WhatsApp</span></a>
+    </div>
   </nav>
 </header>
 
 <main>
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
-    <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+    <div class="hero__bg" aria-hidden="true">
+      <span class="hero__glow hero__glow--1"></span>
+      <span class="hero__glow hero__glow--2"></span>
+      <span class="hero__ring"></span>
+      <svg class="hero__branch" viewBox="0 0 260 440" fill="none" stroke="currentColor" aria-hidden="true"><path d="M214 10C168 112 128 236 66 428" stroke-width="1.5" stroke-linecap="round"/><g transform="translate(200.4 41.3) rotate(154.9) scale(0.72)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(188.2 70.8) rotate(55.8) scale(0.94)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(176.2 101.9) rotate(166.8) scale(0.90)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(164.0 134.6) rotate(54.0) scale(0.86)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(151.6 169.2) rotate(165.4) scale(0.83)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(138.9 205.9) rotate(52.9) scale(0.79)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(125.7 244.9) rotate(164.5) scale(0.75)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(112.0 286.4) rotate(52.2) scale(0.71)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(97.5 330.7) rotate(164.0) scale(0.68)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(82.2 377.8) rotate(51.9) scale(0.64)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(68.8 419.4) rotate(149.9) scale(0.62)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g></svg>
+    </div>
+
     <div class="container hero__grid">
       <div class="hero__copy reveal">
-        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="hero_eyebrow">Практичний психолог · Одеса</span></p>
-        <h1 class="hero__name" data-i18n="hero_name">Світлана Володимирівна Витупоренко</h1>
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="hero_eyebrow">Практичний психолог · Одеса</span></p>
+        <h1 class="hero__name" id="hero-title" data-i18n="hero_name">Світлана Володимирівна <em class="hero__surname">Витупоренко</em></h1>
         <p class="hero__lead" data-i18n="hero_lead">Психологічна підтримка підлітків від 13 років, молоді та дорослих. Допомагаю долати тривогу та вигорання, розв&rsquo;язувати сімейні й особистісні кризи та знаходити власний шлях — у безпечному просторі поваги та прийняття.</p>
 
         <div class="hero__chips">
@@ -78,28 +91,45 @@
           <span class="chip"><span data-i18n="hero_chip_family">підтримка сімей</span></span>
         </div>
 
-        <div class="hero__cta">
-          <a class="btn btn--primary" href="#contacts"><span data-i18n="cta_book_long">Записатися на прийом</span><span class="btn__arrow" aria-hidden="true">→</span></a>
-          <a class="btn btn--ghost" href="#about" data-i18n="cta_more">Дізнатися більше</a>
+        <div class="hero__actions">
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="booking.html"><span data-i18n="cta_book_long">Записатися на прийом</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#about" data-i18n="cta_more">Дізнатися більше</a>
+          </div>
+          <div class="hero__connect">
+            <a class="hero__phone" href="tel:+380965565431">
+              <span class="hero__phone-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.2 3.5h3.1l1.6 4-2 1.3a11 11 0 0 0 4.6 4.6l1.3-2 4 1.6v3.1a1.9 1.9 0 0 1-2 1.9A15.9 15.9 0 0 1 4.3 5.5a1.9 1.9 0 0 1 1.9-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+              <span class="hero__phone-text">
+                <span class="hero__phone-label" data-i18n="contact_phone_label">Телефон для запису</span>
+                <span class="hero__phone-num" dir="ltr">+38 (096) 556-54-31</span>
+              </span>
+            </a>
+            <div class="hero__channels">
+              <a class="channel-btn channel-btn--sm" href="https://t.me/VSV977" target="_blank" rel="noopener"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M21.2 3.4 2.8 10.7c-.7.3-.7 1.3.1 1.6l4.6 1.6 1.7 5.2c.2.7 1.1.8 1.5.3l2.5-2.8 4.6 3.4c.6.4 1.4.1 1.6-.6l3-14.5c.2-.9-.4-1.6-1.2-1.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.5 13.9 21.2 3.4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span data-i18n="channel_telegram">Telegram</span></a>
+              <a class="channel-btn channel-btn--sm" href="https://wa.me/380965565431" target="_blank" rel="noopener"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.6a8.4 8.4 0 0 0-7.3 12.6L3.5 20.5l4.4-1.2A8.4 8.4 0 1 0 12 3.6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.3 8.4h1.5l.7 1.9-1 .7a6 6 0 0 0 2.5 2.5l.7-1 1.9.7v1.5c0 .5-.5.9-1 .9a7.4 7.4 0 0 1-6.2-6.2c0-.5.4-1 .9-1Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span><span data-i18n="channel_whatsapp">WhatsApp</span></a>
+            </div>
+          </div>
         </div>
 
         <p class="hero__place">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.5"/></svg>
           <span data-i18n="hero_place">Амбулаторія сімейного доктора, вул. Ак. Корольова, 72а</span>
         </p>
       </div>
 
       <div class="hero__photo-wrap reveal">
+        <span class="hero__photo-frame" aria-hidden="true"></span>
         <div class="hero__arch">
           <img src="assets/svitlana.jpg" alt="Світлана Володимирівна Витупоренко, практичний психолог" width="1080" height="1440" fetchpriority="high">
         </div>
-        <div class="hero__badge hero__badge--exp">
+        <div class="hero__badge">
           <span class="hero__badge-num" dir="ltr">20+</span>
-          <span data-i18n="hero_badge_exp">років практичного досвіду</span>
+          <span class="hero__badge-label" data-i18n="hero_badge_exp">років практичного досвіду</span>
         </div>
         <figure class="hero__quote-card">
+          <svg class="hero__quote-mark" viewBox="0 0 26 20" aria-hidden="true"><path d="M0 20V11.7C0 5 4.2 1.2 11 0l.8 3.1C7.8 4.1 5.8 6.1 5.7 9h4.3v11H0Zm14 0V11.7C14 5 18.2 1.2 25 0l.8 3.1c-4 1-6 3-6.1 5.9h4.3v11H14Z" fill="currentColor"/></svg>
           <blockquote data-i18n="hero_quote">«Кожна особистість заслуговує на повагу як таку»</blockquote>
-          <figcaption>— <span data-i18n="hero_quote_attr">Карл Роджерс, гуманістична психологія</span></figcaption>
+          <figcaption><span class="hero__quote-line" aria-hidden="true"></span><span data-i18n="hero_quote_attr">Карл Роджерс, гуманістична психологія</span></figcaption>
         </figure>
       </div>
     </div>
@@ -107,7 +137,7 @@
     <div class="container">
       <div class="stats reveal">
         <div class="stat">
-          <div class="stat__num"><span dir="ltr"><span class="counter" data-count="20">20</span>+</span></div>
+          <div class="stat__num"><span dir="ltr"><span class="counter" data-count="20">20</span><span class="stat__plus">+</span></span></div>
           <div class="stat__label" data-i18n="stat_exp">років практичного досвіду</div>
         </div>
         <div class="stat">
@@ -127,34 +157,49 @@
   </section>
 
   <!-- ABOUT -->
-  <section class="section" id="about">
+  <section class="section about" id="about" aria-labelledby="about-title">
     <div class="container about__grid">
-      <div class="about__photo reveal">
-        <img src="assets/svitlana-sm.jpg" alt="" width="540" height="720" loading="lazy">
-        <div class="about__photo-card">
-          <span class="about__photo-name" data-i18n="about_photo_name">Світлана Витупоренко</span>
-          <span data-i18n="about_photo_role">психолог · дитячий психолог (підлітки від 13 років)</span>
-        </div>
+      <div class="about__visual reveal">
+        <figure class="about__photo">
+          <span class="about__photo-panel" aria-hidden="true"></span>
+          <span class="about__photo-outline" aria-hidden="true"></span>
+          <div class="about__photo-img">
+            <img src="assets/svitlana-sm.jpg" alt="" width="540" height="720" loading="lazy">
+          </div>
+          <figcaption class="about__photo-card">
+            <span class="about__photo-name" data-i18n="about_photo_name">Світлана Витупоренко</span>
+            <span class="about__photo-role" data-i18n="about_photo_role">психолог · дитячий психолог (підлітки від 13 років)</span>
+          </figcaption>
+        </figure>
       </div>
 
       <div class="about__copy reveal">
-        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="about_eyebrow">Про мене</span></p>
-        <h2 data-i18n="about_title">Поруч у складні моменти життя</h2>
+        <p class="eyebrow"><span class="eyebrow__num" dir="ltr" aria-hidden="true">01</span><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="about_eyebrow">Про мене</span></p>
+        <h2 id="about-title" data-i18n="about_title">Поруч у складні моменти життя</h2>
         <p data-i18n="about_p1">Я — практичний психолог із досвідом понад 20 років. Працюю з підлітками від 13 років, молоддю та дорослими, а також із сім&rsquo;ями в кризових ситуаціях.</p>
         <p data-i18n="about_p2">Маю досвід діагностичної, консультаційної та корекційної роботи з емоційно-вольовою, пізнавальною та особистісною сферою. Допомагаю розв&rsquo;язувати міжособистісні та внутрішньоособистісні конфлікти, супроводжую у подоланні тривожності, депресії, травматичного досвіду та емоційного вигорання, розвиваю стресостійкість і стратегії подолання стресу.</p>
 
         <div class="audiences">
           <article class="audience">
-            <h3 data-i18n="aud1_t">Підліткам і молоді</h3>
-            <p data-i18n="aud1_p">Підтримка у період дорослішання від 13 років: емоційна сфера, впевненість у собі, стосунки та вибір професійного шляху.</p>
+            <span class="audience__num" dir="ltr" aria-hidden="true">01</span>
+            <div>
+              <h3 data-i18n="aud1_t">Підліткам і молоді</h3>
+              <p data-i18n="aud1_p">Підтримка у період дорослішання від 13 років: емоційна сфера, впевненість у собі, стосунки та вибір професійного шляху.</p>
+            </div>
           </article>
           <article class="audience">
-            <h3 data-i18n="aud2_t">Дорослим</h3>
-            <p data-i18n="aud2_p">Тривожність, вигорання, травматичний досвід і внутрішні конфлікти — супровід у складні періоди та відновлення внутрішнього ресурсу.</p>
+            <span class="audience__num" dir="ltr" aria-hidden="true">02</span>
+            <div>
+              <h3 data-i18n="aud2_t">Дорослим</h3>
+              <p data-i18n="aud2_p">Тривожність, вигорання, травматичний досвід і внутрішні конфлікти — супровід у складні періоди та відновлення внутрішнього ресурсу.</p>
+            </div>
           </article>
           <article class="audience">
-            <h3 data-i18n="aud3_t">Сім&rsquo;ям</h3>
-            <p data-i18n="aud3_p">Допомога в кризових ситуаціях як у дитячо-батьківських, так і в подружніх стосунках.</p>
+            <span class="audience__num" dir="ltr" aria-hidden="true">03</span>
+            <div>
+              <h3 data-i18n="aud3_t">Сім&rsquo;ям</h3>
+              <p data-i18n="aud3_p">Допомога в кризових ситуаціях як у дитячо-батьківських, так і в подружніх стосунках.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -162,47 +207,68 @@
   </section>
 
   <!-- HELP -->
-  <section class="section section--alt" id="help">
+  <section class="section help" id="help" aria-labelledby="help-title">
+    <svg class="help__branch" viewBox="0 0 260 440" fill="none" stroke="currentColor" aria-hidden="true"><path d="M214 10C168 112 128 236 66 428" stroke-width="1.5" stroke-linecap="round"/><g transform="translate(200.4 41.3) rotate(154.9) scale(0.72)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(188.2 70.8) rotate(55.8) scale(0.94)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(176.2 101.9) rotate(166.8) scale(0.90)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(164.0 134.6) rotate(54.0) scale(0.86)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(151.6 169.2) rotate(165.4) scale(0.83)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(138.9 205.9) rotate(52.9) scale(0.79)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(125.7 244.9) rotate(164.5) scale(0.75)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(112.0 286.4) rotate(52.2) scale(0.71)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(97.5 330.7) rotate(164.0) scale(0.68)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(82.2 377.8) rotate(51.9) scale(0.64)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(68.8 419.4) rotate(149.9) scale(0.62)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g></svg>
     <div class="container">
-      <div class="section__head reveal">
-        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="help_eyebrow">Напрями допомоги</span></p>
-        <h2 data-i18n="help_title">Чим можу допомогти</h2>
+      <div class="section__head section__head--split reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__num" dir="ltr" aria-hidden="true">02</span><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="help_eyebrow">Напрями допомоги</span></p>
+          <h2 id="help-title" data-i18n="help_title">Чим можу допомогти</h2>
+        </div>
         <p class="section__sub" data-i18n="help_sub">Основні напрями психологічної підтримки підлітків від 13 років, молоді та дорослих.</p>
       </div>
 
-      <div class="cards">
-        <article class="card reveal">
-          <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.3-9.3-9A5.4 5.4 0 0 1 12 6.2 5.4 5.4 0 0 1 21.3 11C19 15.7 12 20 12 20Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+      <div class="help__grid">
+        <article class="help-item reveal">
+          <div class="help-item__top">
+            <span class="help-item__num" dir="ltr" aria-hidden="true">01</span>
+            <span class="help-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20.3S4.4 15.7 4.4 9.8A5.5 5.5 0 0 1 12 6.2a5.5 5.5 0 0 1 7.6 3.6c0 5.9-7.6 10.5-7.6 10.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.4 11.4c.4-1 1.2-1.6 2.4-1.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+          </div>
           <h3 data-i18n="help1_t">Тривога та вигорання</h3>
           <p data-i18n="help1_p">Супровід у подоланні тривожності, депресивних станів, наслідків травматичного досвіду та емоційного вигорання.</p>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 19c.8-2.8 3-4.2 5.5-4.2S13.7 16.2 14.5 19M15.5 15.4c2 .3 3.5 1.6 4.2 3.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+        <article class="help-item reveal">
+          <div class="help-item__top">
+            <span class="help-item__num" dir="ltr" aria-hidden="true">02</span>
+            <span class="help-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="7.6" r="2.9" stroke="currentColor" stroke-width="1.5"/><path d="M7 19.6c.5-3.1 2.3-4.8 5-4.8s4.5 1.7 5 4.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="4.9" cy="10.2" r="1.9" stroke="currentColor" stroke-width="1.5"/><path d="M1.8 18.4c.3-2 1.4-3.3 3-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="19.1" cy="10.2" r="1.9" stroke="currentColor" stroke-width="1.5"/><path d="M22.2 18.4c-.3-2-1.4-3.3-3-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+          </div>
           <h3 data-i18n="help2_t">Сімейні кризи</h3>
           <p data-i18n="help2_p">Допомога сім&rsquo;ям у кризових ситуаціях — у дитячо-батьківських і в подружніх стосунках.</p>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 3v4m8-4v4M5 8h14M6 8v12h12V8M10 13h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <article class="help-item reveal">
+          <div class="help-item__top">
+            <span class="help-item__num" dir="ltr" aria-hidden="true">03</span>
+            <span class="help-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4.4 4.5h7.2a2.4 2.4 0 0 1 2.4 2.4v2.8a2.4 2.4 0 0 1-2.4 2.4H8.2l-2.9 2.2v-2.2h-.9A2.4 2.4 0 0 1 2 9.7V6.9a2.4 2.4 0 0 1 2.4-2.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15.2 8.4h4.4A2.4 2.4 0 0 1 22 10.8v2.8a2.4 2.4 0 0 1-2.4 2.4h-.8v2.2l-2.9-2.2h-3.5a2.4 2.4 0 0 1-2.4-2.4v-.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+          </div>
           <h3 data-i18n="help3_t">Конфлікти</h3>
           <p data-i18n="help3_p">Сприяння розв&rsquo;язанню міжособистісних і внутрішньоособистісних конфліктів.</p>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.6-3 8.2-7 10-4-1.8-7-5.4-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 12l2 2 3.5-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <article class="help-item reveal">
+          <div class="help-item__top">
+            <span class="help-item__num" dir="ltr" aria-hidden="true">04</span>
+            <span class="help-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2 19.2 5.8v5.3c0 4.5-2.9 8-7.2 9.7-4.3-1.7-7.2-5.2-7.2-9.7V5.8L12 3.2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.9 11.9l2.1 2.1 4-4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
           <h3 data-i18n="help4_t">Стресостійкість</h3>
           <p data-i18n="help4_p">Розвиток стресостійкості та власних стратегій подолання стресу будь-якої складності.</p>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div>
+        <article class="help-item reveal">
+          <div class="help-item__top">
+            <span class="help-item__num" dir="ltr" aria-hidden="true">05</span>
+            <span class="help-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.5"/><path d="M15.4 8.6l-2 4.8-4.8 2 2-4.8 4.8-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></svg></span>
+          </div>
           <h3 data-i18n="help5_t">Профорієнтація</h3>
           <p data-i18n="help5_p">Консультаційна та діагностична робота щодо вибору професійного шляху.</p>
         </article>
 
-        <article class="card reveal">
-          <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 20V9.5L12 4l8 5.5V20M9.5 20v-5.5h5V20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <article class="help-item reveal">
+          <div class="help-item__top">
+            <span class="help-item__num" dir="ltr" aria-hidden="true">06</span>
+            <span class="help-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4.6" y="4.6" width="14.8" height="16.2" rx="2.6" stroke="currentColor" stroke-width="1.5"/><path d="M9 4.6V3.9c0-.7.6-1.3 1.3-1.3h3.4c.7 0 1.3.6 1.3 1.3v.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8.2 12.2h1.9l1.1-2 1.5 3.8 1.1-1.8h1.9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.6 16.8h6.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+          </div>
           <h3 data-i18n="help6_t">Діагностика та корекція</h3>
           <p data-i18n="help6_p">Досвід роботи з емоційно-вольовою, пізнавальною та особистісною сферою підлітків і дорослих.</p>
         </article>
@@ -211,51 +277,56 @@
   </section>
 
   <!-- QUOTE BAND -->
-  <section class="quote-band">
-    <div class="container reveal">
-      <svg class="quote-band__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22.8C0 9.9 7.2 2.4 19.8 0l1.4 5.6C14 7.3 10.6 11 10.3 16H18v20H0Zm27 0V22.8C27 9.9 34.2 2.4 46.8 0l1.2 5.6C40.9 7.3 37.5 11 37.2 16H45v20H27Z" transform="scale(.95)"/></svg>
+  <section class="quote-band" aria-label="Цитата">
+    <div class="container quote-band__inner reveal">
+      <svg class="quote-band__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22.8C0 9.9 7.2 2.4 19.8 0l1.4 5.6C14 7.3 10.6 11 10.3 16H18v20H0Zm27 0V22.8C27 9.9 34.2 2.4 46.8 0l1.2 5.6C40.9 7.3 37.5 11 37.2 16H45v20H27Z" fill="currentColor"/></svg>
       <p class="quote-band__text" data-i18n="quote_band">Кожна особистість має безумовну цінність і заслуговує на повагу як таку</p>
       <p class="quote-band__attr" data-i18n="quote_band_attr">принцип гуманістичної психології Карла Роджерса</p>
     </div>
   </section>
 
   <!-- APPROACH -->
-  <section class="section" id="approach">
-    <div class="container">
-      <div class="section__head reveal">
-        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="approach_eyebrow">Мій підхід</span></p>
-        <h2 data-i18n="approach_title">Три принципи Карла Роджерса</h2>
+  <section class="section approach" id="approach" aria-labelledby="approach-title">
+    <div class="container approach__grid">
+      <div class="approach__intro reveal">
+        <p class="eyebrow"><span class="eyebrow__num" dir="ltr" aria-hidden="true">03</span><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="approach_eyebrow">Мій підхід</span></p>
+        <h2 id="approach-title" data-i18n="approach_title">Три принципи Карла Роджерса</h2>
         <p class="section__sub" data-i18n="approach_sub">У роботі я дотримуюся трьох основних принципів гуманістичної психології, зокрема Карла Роджерса:</p>
+        <p class="approach__note" data-i18n="approach_note">Це означає — без осуду, із повагою до вашого життєвого досвіду та вірою у вашу здатність змінюватися у власному темпі.</p>
       </div>
 
       <div class="principles">
         <article class="principle reveal">
-          <span class="principle__num" dir="ltr">01</span>
-          <h3 data-i18n="pr1_t">Безумовна цінність особистості</h3>
-          <p data-i18n="pr1_p">Кожна особистість має безумовну цінність і заслуговує на повагу як таку.</p>
+          <span class="principle__num" dir="ltr" aria-hidden="true">01</span>
+          <div>
+            <h3 data-i18n="pr1_t">Безумовна цінність особистості</h3>
+            <p data-i18n="pr1_p">Кожна особистість має безумовну цінність і заслуговує на повагу як таку.</p>
+          </div>
         </article>
         <article class="principle reveal">
-          <span class="principle__num" dir="ltr">02</span>
-          <h3 data-i18n="pr2_t">Відповідальність за себе</h3>
-          <p data-i18n="pr2_p">Кожна особистість може бути відповідальною за себе.</p>
+          <span class="principle__num" dir="ltr" aria-hidden="true">02</span>
+          <div>
+            <h3 data-i18n="pr2_t">Відповідальність за себе</h3>
+            <p data-i18n="pr2_p">Кожна особистість може бути відповідальною за себе.</p>
+          </div>
         </article>
         <article class="principle reveal">
-          <span class="principle__num" dir="ltr">03</span>
-          <h3 data-i18n="pr3_t">Право вибору</h3>
-          <p data-i18n="pr3_p">Кожна особистість має право вибирати цінності та цілі й приймати самостійні рішення.</p>
+          <span class="principle__num" dir="ltr" aria-hidden="true">03</span>
+          <div>
+            <h3 data-i18n="pr3_t">Право вибору</h3>
+            <p data-i18n="pr3_p">Кожна особистість має право вибирати цінності та цілі й приймати самостійні рішення.</p>
+          </div>
         </article>
       </div>
-
-      <p class="approach__note reveal" data-i18n="approach_note">Це означає — без осуду, із повагою до вашого життєвого досвіду та вірою у вашу здатність змінюватися у власному темпі.</p>
     </div>
   </section>
 
   <!-- EDUCATION -->
-  <section class="section section--alt" id="education">
+  <section class="section edu" id="education" aria-labelledby="edu-title">
     <div class="container edu__grid">
       <div class="reveal">
-        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="edu_eyebrow">Освіта та досвід</span></p>
-        <h2 data-i18n="edu_title">Освіта</h2>
+        <p class="eyebrow"><span class="eyebrow__num" dir="ltr" aria-hidden="true">04</span><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="edu_eyebrow">Освіта та досвід</span></p>
+        <h2 id="edu-title" data-i18n="edu_title">Освіта</h2>
         <div class="edu__card">
           <span class="edu__uni-badge" aria-hidden="true" data-i18n="edu_badge">К.Д.У.</span>
           <div>
@@ -297,25 +368,25 @@
   </section>
 
   <!-- STEPS -->
-  <section class="section" id="steps">
+  <section class="section steps-section" id="steps" aria-labelledby="steps-title">
     <div class="container">
-      <div class="section__head reveal">
-        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="steps_eyebrow">Як почати</span></p>
-        <h2 data-i18n="steps_title">Три кроки до першої зустрічі</h2>
+      <div class="section__head section__head--center reveal">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__num" dir="ltr" aria-hidden="true">05</span><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="steps_eyebrow">Як почати</span></p>
+        <h2 id="steps-title" data-i18n="steps_title">Три кроки до першої зустрічі</h2>
       </div>
       <div class="steps">
         <div class="step reveal">
-          <span class="step__num" dir="ltr">1</span>
-          <h3 data-i18n="step1_t">Зв&rsquo;яжіться з клінікою</h3>
-          <p data-i18n="step1_p">Зателефонуйте або залиште заявку на сайті Амбулаторії сімейного доктора та оберіть зручний час.</p>
+          <span class="step__num" dir="ltr" aria-hidden="true">01</span>
+          <h3 data-i18n="step1_t">Напишіть або зателефонуйте</h3>
+          <p data-i18n="step1_p">Зателефонуйте за номером +38 (096) 556-54-31, напишіть у Telegram чи WhatsApp або заповніть форму на сторінці запису — і ми оберемо зручний час.</p>
         </div>
         <div class="step reveal">
-          <span class="step__num" dir="ltr">2</span>
+          <span class="step__num" dir="ltr" aria-hidden="true">02</span>
           <h3 data-i18n="step2_t">Перша зустріч</h3>
           <p data-i18n="step2_p">Познайомимося, обговоримо ваш запит і разом визначимо формат подальшої підтримки.</p>
         </div>
         <div class="step reveal">
-          <span class="step__num" dir="ltr">3</span>
+          <span class="step__num" dir="ltr" aria-hidden="true">03</span>
           <h3 data-i18n="step3_t">Регулярна підтримка</h3>
           <p data-i18n="step3_p">Крок за кроком рухатимемося до ваших цілей у безпечному просторі прийняття та поваги.</p>
         </div>
@@ -324,32 +395,39 @@
   </section>
 
   <!-- FAQ -->
-  <section class="section section--alt" id="faq">
-    <div class="container faq__wrap">
-      <div class="section__head reveal">
-        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="faq_eyebrow">Поширені запитання</span></p>
-        <h2 data-i18n="faq_title">Запитання та відповіді</h2>
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="container faq__grid">
+      <div class="faq__intro reveal">
+        <p class="eyebrow"><span class="eyebrow__num" dir="ltr" aria-hidden="true">06</span><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="faq_eyebrow">Поширені запитання</span></p>
+        <h2 id="faq-title" data-i18n="faq_title">Запитання та відповіді</h2>
+        <div class="faq__call">
+          <span class="faq__call-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.2 3.5h3.1l1.6 4-2 1.3a11 11 0 0 0 4.6 4.6l1.3-2 4 1.6v3.1a1.9 1.9 0 0 1-2 1.9A15.9 15.9 0 0 1 4.3 5.5a1.9 1.9 0 0 1 1.9-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+          <span class="faq__call-text">
+            <span class="faq__call-label" data-i18n="contact_phone_label">Телефон для запису</span>
+            <a class="faq__call-num" href="tel:+380965565431" dir="ltr">+38 (096) 556-54-31</a>
+          </span>
+        </div>
       </div>
 
       <div class="faq__list reveal">
         <details class="faq__item">
-          <summary><span data-i18n="faq1_q">З якого віку ви працюєте?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+          <summary><span data-i18n="faq1_q">З якого віку ви працюєте?</span><span class="faq__plus" aria-hidden="true"></span></summary>
           <p data-i18n="faq1_a">Із підлітками від 13 років, а також із молоддю та дорослими.</p>
         </details>
         <details class="faq__item">
-          <summary><span data-i18n="faq2_q">Чи можна звернутися щодо стосунків у сім&rsquo;ї?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+          <summary><span data-i18n="faq2_q">Чи можна звернутися щодо стосунків у сім&rsquo;ї?</span><span class="faq__plus" aria-hidden="true"></span></summary>
           <p data-i18n="faq2_a">Так. Допомагаю сім&rsquo;ям у кризових ситуаціях — як у дитячо-батьківських, так і в подружніх стосунках.</p>
         </details>
         <details class="faq__item">
-          <summary><span data-i18n="faq3_q">Де проходить прийом?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+          <summary><span data-i18n="faq3_q">Де проходить прийом?</span><span class="faq__plus" aria-hidden="true"></span></summary>
           <p data-i18n="faq3_a">Одеса, вул. Ак. Корольова, 72а — Амбулаторія сімейного доктора. Графік: Пн–Пт 8:00–18:00, Сб 8:00–15:00.</p>
         </details>
         <details class="faq__item">
-          <summary><span data-i18n="faq4_q">Як записатися на консультацію?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
-          <p data-i18n="faq4_a">Зателефонуйте до клініки за телефонами нижче або скористайтеся записом на сайті homedoctor.com.ua.</p>
+          <summary><span data-i18n="faq4_q">Як записатися на консультацію?</span><span class="faq__plus" aria-hidden="true"></span></summary>
+          <p data-i18n="faq4_a">Зателефонуйте за номером +38 (096) 556-54-31, напишіть у Telegram чи WhatsApp або скористайтеся формою на сторінці запису.</p>
         </details>
         <details class="faq__item">
-          <summary><span data-i18n="faq5_q">Чи є онлайн-формат?</span><span class="faq__plus" aria-hidden="true">+</span></summary>
+          <summary><span data-i18n="faq5_q">Чи є онлайн-формат?</span><span class="faq__plus" aria-hidden="true"></span></summary>
           <p data-i18n="faq5_a">Можливість онлайн-консультації уточнюйте під час запису в клініці.</p>
         </details>
       </div>
@@ -357,48 +435,66 @@
   </section>
 
   <!-- CONTACTS -->
-  <section class="section contacts" id="contacts">
+  <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+    <svg class="contacts__branch" viewBox="0 0 260 440" fill="none" stroke="currentColor" aria-hidden="true"><path d="M214 10C168 112 128 236 66 428" stroke-width="1.5" stroke-linecap="round"/><g transform="translate(200.4 41.3) rotate(154.9) scale(0.72)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(188.2 70.8) rotate(55.8) scale(0.94)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(176.2 101.9) rotate(166.8) scale(0.90)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(164.0 134.6) rotate(54.0) scale(0.86)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(151.6 169.2) rotate(165.4) scale(0.83)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(138.9 205.9) rotate(52.9) scale(0.79)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(125.7 244.9) rotate(164.5) scale(0.75)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(112.0 286.4) rotate(52.2) scale(0.71)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(97.5 330.7) rotate(164.0) scale(0.68)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(82.2 377.8) rotate(51.9) scale(0.64)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g><g transform="translate(68.8 419.4) rotate(149.9) scale(0.62)"><path d="M0 0H10"/><path d="M10 0C26-14 50-16 72-2 50 12 26 12 10 0Z"/><path d="M16 0H60"/></g></svg>
     <div class="container contacts__grid">
       <div class="contacts__copy reveal">
-        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="contact_eyebrow">Контакти</span></p>
-        <h2 data-i18n="contact_title">Запишіться на прийом</h2>
-        <p data-i18n="contact_lead">Прийом проходить в Амбулаторії сімейного доктора в Одесі. Запис — через клініку: телефоном або онлайн.</p>
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__num" dir="ltr" aria-hidden="true">07</span><span class="eyebrow__line" aria-hidden="true"></span><span data-i18n="contact_eyebrow">Контакти</span></p>
+        <h2 id="contacts-title" data-i18n="contact_title">Запишіться на прийом</h2>
+        <p class="contacts__lead" data-i18n="contact_lead">Прийом проходить в Амбулаторії сімейного доктора в Одесі. Запис — особисто: телефоном +38 (096) 556-54-31, у Telegram чи WhatsApp або через форму на сторінці запису.</p>
 
         <ul class="contact-list">
           <li>
             <span class="contact-list__label" data-i18n="contact_addr_label">Адреса</span>
-            <span data-i18n="contact_addr">м. Одеса, вул. Ак. Корольова, 72а — Амбулаторія сімейного доктора</span>
-            <a class="contact-list__map" href="https://www.google.com/maps/search/?api=1&query=%D0%9E%D0%B4%D0%B5%D1%81%D0%B0+%D1%83%D0%BB.+%D0%90%D0%BA.+%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0+72%D0%B0+%D0%90%D0%BC%D0%B1%D1%83%D0%BB%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F+%D1%81%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0" target="_blank" rel="noopener"><span data-i18n="contact_map">Відкрити на карті</span> <span aria-hidden="true">↗</span></a>
+            <span class="contact-list__value">
+              <span data-i18n="contact_addr">м. Одеса, вул. Ак. Корольова, 72а — Амбулаторія сімейного доктора</span>
+              <a class="contact-list__map" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9E%D0%B4%D0%B5%D1%81%D0%B0+%D1%83%D0%BB.+%D0%90%D0%BA.+%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0+72%D0%B0+%D0%90%D0%BC%D0%B1%D1%83%D0%BB%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F+%D1%81%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0" target="_blank" rel="noopener"><span data-i18n="contact_map">Відкрити на карті</span><span class="arrow-ext" aria-hidden="true">↗</span></a>
+            </span>
           </li>
           <li>
             <span class="contact-list__label" data-i18n="contact_hours_label">Графік роботи</span>
-            <span data-i18n="contact_hours">Пн–Пт: 8:00–18:00 · Сб: 8:00–15:00</span>
+            <span class="contact-list__value" data-i18n="contact_hours">Пн–Пт: 8:00–18:00 · Сб: 8:00–15:00</span>
           </li>
           <li>
-            <span class="contact-list__label" data-i18n="contact_phone_label">Телефони клініки</span>
-            <span class="phones" dir="ltr">
-              <a href="tel:+380965584466">+38 (096) 558-44-66</a>
-              <a href="tel:+380955584466">+38 (095) 558-44-66</a>
-              <a href="tel:+380735584466">+38 (073) 558-44-66</a>
+            <span class="contact-list__label" data-i18n="contact_phone_label">Телефон для запису</span>
+            <span class="contact-list__value">
+              <span class="phones phones--main" dir="ltr"><a href="tel:+380965565431">+38 (096) 556-54-31</a></span>
+            </span>
+          </li>
+          <li>
+            <span class="contact-list__label" data-i18n="channel_telegram">Telegram</span>
+            <span class="contact-list__value">
+              <a class="contact-list__link" href="https://t.me/VSV977" target="_blank" rel="noopener" dir="ltr">@VSV977<span class="arrow-ext" aria-hidden="true">↗</span></a>
+            </span>
+          </li>
+          <li>
+            <span class="contact-list__label" data-i18n="channel_whatsapp">WhatsApp</span>
+            <span class="contact-list__value">
+              <a class="contact-list__link" href="https://wa.me/380965565431" target="_blank" rel="noopener" dir="ltr">+38 (096) 556-54-31<span class="arrow-ext" aria-hidden="true">↗</span></a>
             </span>
           </li>
         </ul>
 
         <div class="contacts__cta">
-          <a class="btn btn--primary" href="https://homedoctor.com.ua/ru/konsultaciya-doktora/" target="_blank" rel="noopener"><span data-i18n="contact_cta_online">Записатися на homedoctor.com.ua</span><span class="btn__arrow" aria-hidden="true">↗</span></a>
-          <a class="btn btn--ghost" href="tel:+380965584466"><span data-i18n="contact_cta_call">Зателефонувати</span></a>
+          <a class="btn btn--primary" href="booking.html"><span data-i18n="cta_book_long">Записатися на прийом</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="tel:+380965565431"><svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.2 3.5h3.1l1.6 4-2 1.3a11 11 0 0 0 4.6 4.6l1.3-2 4 1.6v3.1a1.9 1.9 0 0 1-2 1.9A15.9 15.9 0 0 1 4.3 5.5a1.9 1.9 0 0 1 1.9-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-i18n="contact_cta_call">Зателефонувати</span></a>
+          <a class="btn btn--ghost" href="https://t.me/VSV977" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 3.4 2.8 10.7c-.7.3-.7 1.3.1 1.6l4.6 1.6 1.7 5.2c.2.7 1.1.8 1.5.3l2.5-2.8 4.6 3.4c.6.4 1.4.1 1.6-.6l3-14.5c.2-.9-.4-1.6-1.2-1.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.5 13.9 21.2 3.4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-i18n="channel_telegram">Telegram</span></a>
+          <a class="btn btn--ghost" href="https://wa.me/380965565431" target="_blank" rel="noopener"><svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.6a8.4 8.4 0 0 0-7.3 12.6L3.5 20.5l4.4-1.2A8.4 8.4 0 1 0 12 3.6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.3 8.4h1.5l.7 1.9-1 .7a6 6 0 0 0 2.5 2.5l.7-1 1.9.7v1.5c0 .5-.5.9-1 .9a7.4 7.4 0 0 1-6.2-6.2c0-.5.4-1 .9-1Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span data-i18n="channel_whatsapp">WhatsApp</span></a>
         </div>
       </div>
 
-      <div class="contacts__card reveal">
-        <img src="assets/svitlana.jpg" alt="" width="1080" height="1440" loading="lazy">
+      <aside class="contacts__card reveal">
+        <div class="contacts__card-photo">
+          <img src="assets/svitlana.jpg" alt="" width="1080" height="1440" loading="lazy">
+          <span class="contacts__card-seal" aria-hidden="true" data-i18n="brand_mark">СВ</span>
+        </div>
         <div class="contacts__card-body">
           <h3 data-i18n="contact_card_name">Світлана Володимирівна Витупоренко</h3>
-          <p data-i18n="contact_card_role">Психолог · дитячий психолог · стаж понад 20 років</p>
-          <a href="https://homedoctor.com.ua/ru/vitopurenko-svitlana/" target="_blank" rel="noopener"><span data-i18n="contact_profile">Профіль на homedoctor.com.ua</span> <span aria-hidden="true">↗</span></a>
-          <p class="contacts__card-note" data-i18n="contact_card_note">Запис на прийом здійснюється через Амбулаторію сімейного доктора.</p>
+          <p class="contacts__card-role" data-i18n="contact_card_role">Психолог · дитячий психолог · стаж понад 20 років</p>
+          <a class="contacts__card-link" href="https://homedoctor.com.ua/ru/vitopurenko-svitlana/" target="_blank" rel="noopener"><span data-i18n="contact_profile">Профіль на homedoctor.com.ua</span><span class="arrow-ext" aria-hidden="true">↗</span></a>
+          <p class="contacts__card-note" data-i18n="contact_card_note">Запис на прийом — особисто: телефоном +38 (096) 556-54-31, у Telegram чи WhatsApp або через форму на сторінці запису.</p>
         </div>
-      </div>
+      </aside>
     </div>
   </section>
 </main>
@@ -406,7 +502,7 @@
 <footer class="footer">
   <div class="container footer__inner">
     <div class="footer__brand">
-      <span class="brand__mark" aria-hidden="true" data-i18n="brand_mark">СВ</span>
+      <span class="brand__mark brand__mark--light" aria-hidden="true" data-i18n="brand_mark">СВ</span>
       <div>
         <p class="footer__name" data-i18n="footer_name">Світлана Володимирівна Витупоренко</p>
         <p class="footer__role" data-i18n="footer_role">практичний психолог · Одеса</p>
@@ -416,17 +512,25 @@
       <a href="#about" data-i18n="nav_about">Про мене</a>
       <a href="#help" data-i18n="nav_help">Допомога</a>
       <a href="#approach" data-i18n="nav_approach">Підхід</a>
+      <a href="#education" data-i18n="nav_education">Освіта</a>
+      <a href="booking.html" data-i18n="nav_booking">Запис</a>
       <a href="#contacts" data-i18n="nav_contacts">Контакти</a>
     </nav>
+    <div class="footer__channels">
+      <a class="channel-btn channel-btn--sm channel-btn--dark" href="tel:+380965565431"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.2 3.5h3.1l1.6 4-2 1.3a11 11 0 0 0 4.6 4.6l1.3-2 4 1.6v3.1a1.9 1.9 0 0 1-2 1.9A15.9 15.9 0 0 1 4.3 5.5a1.9 1.9 0 0 1 1.9-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span data-i18n="channel_phone">Телефон</span></a>
+      <a class="channel-btn channel-btn--sm channel-btn--dark" href="https://t.me/VSV977" target="_blank" rel="noopener"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M21.2 3.4 2.8 10.7c-.7.3-.7 1.3.1 1.6l4.6 1.6 1.7 5.2c.2.7 1.1.8 1.5.3l2.5-2.8 4.6 3.4c.6.4 1.4.1 1.6-.6l3-14.5c.2-.9-.4-1.6-1.2-1.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.5 13.9 21.2 3.4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span data-i18n="channel_telegram">Telegram</span></a>
+      <a class="channel-btn channel-btn--sm channel-btn--dark" href="https://wa.me/380965565431" target="_blank" rel="noopener"><span class="channel-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.6a8.4 8.4 0 0 0-7.3 12.6L3.5 20.5l4.4-1.2A8.4 8.4 0 1 0 12 3.6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.3 8.4h1.5l.7 1.9-1 .7a6 6 0 0 0 2.5 2.5l.7-1 1.9.7v1.5c0 .5-.5.9-1 .9a7.4 7.4 0 0 1-6.2-6.2c0-.5.4-1 .9-1Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span><span data-i18n="channel_whatsapp">WhatsApp</span></a>
+    </div>
     <div class="footer__meta">
       <p>© <span id="year">2026</span> <span data-i18n="footer_rights">Світлана Витупоренко. Усі права захищено.</span></p>
+      <p class="footer__phone"><span data-i18n="contact_phone_label">Телефон для запису</span>: <a href="tel:+380965565431" dir="ltr">+38 (096) 556-54-31</a></p>
       <p class="footer__source"><span data-i18n="footer_source">Інформація про спеціаліста — зі сторінки</span> <a href="https://homedoctor.com.ua/ru/vitopurenko-svitlana/" target="_blank" rel="noopener" dir="ltr">homedoctor.com.ua</a></p>
     </div>
   </div>
 </footer>
 
-<a class="float-call" href="tel:+380965584466" aria-label="Зателефонувати до клініки">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+<a class="float-call" href="tel:+380965565431" aria-label="Зателефонувати психологу">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.2 3.5h3.1l1.6 4-2 1.3a11 11 0 0 0 4.6 4.6l1.3-2 4 1.6v3.1a1.9 1.9 0 0 1-2 1.9A15.9 15.9 0 0 1 4.3 5.5a1.9 1.9 0 0 1 1.9-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
   <span data-i18n="float_call">Зателефонувати</span>
 </a>
 

@@ -18,7 +18,7 @@
       cta_book_long: "Записатися на прийом",
       cta_more: "Дізнатися більше",
       hero_eyebrow: "Практичний психолог · Одеса",
-      hero_name: "Світлана Володимирівна Витупоренко",
+      hero_name: "Світлана Володимирівна <em class='hero__surname'>Витупоренко</em>",
       hero_lead: "Психологічна підтримка підлітків від 13 років, молоді та дорослих. Допомагаю долати тривогу та вигорання, розв’язувати сімейні й особистісні кризи та знаходити власний шлях — у безпечному просторі поваги та прийняття.",
       hero_chip_exp: "років досвіду",
       hero_chip_age: "від 13 років і дорослі",
@@ -90,8 +90,8 @@
       tl3_p: "Робота на засадах принципів Карла Роджерса: повага, відповідальність і право вибору.",
       steps_eyebrow: "Як почати",
       steps_title: "Три кроки до першої зустрічі",
-      step1_t: "Зв’яжіться з клінікою",
-      step1_p: "Зателефонуйте або залиште заявку на сайті Амбулаторії сімейного доктора та оберіть зручний час.",
+      step1_t: "Напишіть або зателефонуйте",
+      step1_p: "Зателефонуйте за номером +38 (096) 556-54-31, напишіть у Telegram чи WhatsApp або заповніть форму на сторінці запису — і ми оберемо зручний час.",
       step2_t: "Перша зустріч",
       step2_p: "Познайомимося, обговоримо ваш запит і разом визначимо формат подальшої підтримки.",
       step3_t: "Регулярна підтримка",
@@ -105,29 +105,121 @@
       faq3_q: "Де проходить прийом?",
       faq3_a: "Одеса, вул. Ак. Корольова, 72а — Амбулаторія сімейного доктора. Графік: Пн–Пт 8:00–18:00, Сб 8:00–15:00.",
       faq4_q: "Як записатися на консультацію?",
-      faq4_a: "Зателефонуйте до клініки за телефонами нижче або скористайтеся записом на сайті homedoctor.com.ua.",
+      faq4_a: "Зателефонуйте за номером +38 (096) 556-54-31, напишіть у Telegram чи WhatsApp або скористайтеся формою на сторінці запису.",
       faq5_q: "Чи є онлайн-формат?",
       faq5_a: "Можливість онлайн-консультації уточнюйте під час запису в клініці.",
       contact_eyebrow: "Контакти",
       contact_title: "Запишіться на прийом",
-      contact_lead: "Прийом проходить в Амбулаторії сімейного доктора в Одесі. Запис — через клініку: телефоном або онлайн.",
+      contact_lead: "Прийом проходить в Амбулаторії сімейного доктора в Одесі. Запис — особисто: телефоном +38 (096) 556-54-31, у Telegram чи WhatsApp або через форму на сторінці запису.",
       contact_addr_label: "Адреса",
       contact_addr: "м. Одеса, вул. Ак. Корольова, 72а — Амбулаторія сімейного доктора",
       contact_map: "Відкрити на карті",
       contact_hours_label: "Графік роботи",
       contact_hours: "Пн–Пт: 8:00–18:00 · Сб: 8:00–15:00",
-      contact_phone_label: "Телефони клініки",
-      contact_cta_online: "Записатися на homedoctor.com.ua",
+      contact_phone_label: "Телефон для запису",
       contact_cta_call: "Зателефонувати",
       contact_card_name: "Світлана Володимирівна Витупоренко",
       contact_card_role: "Психолог · дитячий психолог · стаж понад 20 років",
       contact_profile: "Профіль на homedoctor.com.ua",
-      contact_card_note: "Запис на прийом здійснюється через Амбулаторію сімейного доктора.",
+      contact_card_note: "Запис на прийом — особисто: телефоном +38 (096) 556-54-31, у Telegram чи WhatsApp або через форму на сторінці запису.",
       footer_name: "Світлана Володимирівна Витупоренко",
       footer_role: "практичний психолог · Одеса",
       footer_rights: "Світлана Витупоренко. Усі права захищено.",
       footer_source: "Інформація про спеціаліста — зі сторінки",
-      float_call: "Зателефонувати"
+      float_call: "Зателефонувати",
+      /* --- direct channels --- */
+      nav_booking: "Запис",
+      channel_phone: "Телефон",
+      channel_telegram: "Telegram",
+      channel_whatsapp: "WhatsApp",
+      /* --- booking page (UA) --- */
+      __booking_title: "Запис на консультацію — Світлана Витупоренко, психолог в Одесі",
+      __booking_desc: "Запис на консультацію до практичного психолога Світлани Витупоренко: телефон, Telegram, WhatsApp або форма на сторінці запису. Одеса, вул. Ак. Корольова, 72а.",
+      booking_eyebrow: "Особистий контакт",
+      booking_title: "Запис на консультацію",
+      booking_lead: "Рада, що ви вирішили зробити цей крок. Оберіть зручний спосіб: напишіть у Telegram чи WhatsApp, зателефонуйте — або дайте відповіді на кілька коротких запитань нижче, щоб отримати готове повідомлення.",
+      btn_tg: "Написати в Telegram",
+      btn_wa: "Написати у WhatsApp",
+      btn_call: "Зателефонувати",
+      btn_quiz: "Підібрати запит і скласти повідомлення",
+      quiz_eyebrow: "Конструктор звернення",
+      quiz_title: "З чим ви хочете працювати?",
+      quiz_sub: "Три короткі запитання — і ви отримаєте готовий текст, який можна надіслати в Telegram чи WhatsApp або використати для дзвінка.",
+      quiz_prog_1: "Тема",
+      quiz_prog_2: "Для кого",
+      quiz_prog_3: "Зв’язок",
+      quiz_prog_4: "Повідомлення",
+      quiz_s1_title: "Оберіть тему",
+      quiz_s1_hint: "Можна обрати кілька тем. «Просто консультація» — якщо не впевнені, з чого почати (цей варіант не поєднується з іншими).",
+      quiz_s1_error: "Оберіть хоча б одну тему або «Просто консультація».",
+      quiz_t_just: "Просто консультація — не знаю, з чого почати",
+      quiz_t_anxiety: "Тривожність",
+      quiz_t_depression: "Депресивний стан, апатія",
+      quiz_t_trauma: "Травматичний досвід",
+      quiz_t_burnout: "Емоційне вигорання",
+      quiz_t_stress: "Стрес і стресостійкість",
+      quiz_t_inter: "Міжособистісні конфлікти (з іншими людьми)",
+      quiz_t_intra: "Внутрішньособистісні конфлікти (із собою, невпевненість)",
+      quiz_t_parents: "Дитячо-батьківські стосунки",
+      quiz_t_family: "Подружні стосунки та сімейні кризи",
+      quiz_t_career: "Профорієнтація, вибір професійного шляху",
+      quiz_t_teen: "Підліток від 13 років (емоції, поведінка, навчання)",
+      quiz_t_cognitive: "Пізнавальна сфера: увага, пам’ять, мислення (діагностика та корекція)",
+      quiz_t_personal: "Особистісна сфера: впевненість у собі, самопізнання",
+      quiz_s2_title: "Для кого консультація?",
+      quiz_w_self: "Для себе",
+      quiz_w_teen: "Для підлітка (від 13 років)",
+      quiz_w_family: "Для пари або сім’ї",
+      quiz_s3_title: "Як вам зручніше зв’язатися?",
+      quiz_ch_tg: "Telegram",
+      quiz_ch_wa: "WhatsApp",
+      quiz_ch_call: "Дзвінок",
+      quiz_name_label: "Як до вас звертатися? (необов’язково)",
+      quiz_name_ph: "Наприклад, Олена",
+      quiz_next: "Далі",
+      quiz_back: "Назад",
+      quiz_build: "Сформувати повідомлення",
+      quiz_result_title: "Ваше повідомлення",
+      quiz_result_sub: "Перевірте текст і надішліть його у зручному месенджері або скопіюйте.",
+      quiz_hint: "Відкриється чат із готовим текстом — залишиться натиснути «Надіслати».",
+      quiz_send_tg: "Відкрити Telegram",
+      quiz_send_wa: "Відкрити WhatsApp",
+      quiz_send_call: "Зателефонувати",
+      quiz_copy: "Скопіювати текст",
+      quiz_copied: "Скопійовано!",
+      quiz_copy_fail: "Не вдалося скопіювати автоматично — виділіть текст у полі вище.",
+      quiz_badge_preferred: "Ваш вибір",
+      quiz_edit: "Редагувати відповіді",
+      quiz_reset: "Почати заново",
+      booking_contacts_title: "Як зі мною зв’язатися",
+      booking_contacts_lead: "Телефон, Telegram і WhatsApp — особисті канали для запису. Прийом проходить в Амбулаторії сімейного доктора в Одесі.",
+      msg_greeting: "Добрий день, Світлано Володимирівно!",
+      msg_name: "Мене звати {name}.",
+      msg_intro: "Хочу записатися на консультацію.",
+      msg_topics: "Тема: {topics}.",
+      msg_just: "просто консультація — хочу порадитися, з чого почати",
+      msg_for: "Консультація для: {who}.",
+      msg_channel: "Зручний зв’язок: {channel}.",
+      msg_closing: "Коли вам буде зручно зустрітися?",
+      mw_self: "себе",
+      mw_teen: "підлітка (від 13 років)",
+      mw_family: "пари або сім’ї",
+      mc_tg: "Telegram",
+      mc_wa: "WhatsApp",
+      mc_call: "Дзвінок",
+      mt_anxiety: "тривожність",
+      mt_depression: "депресивний стан, апатія",
+      mt_trauma: "травматичний досвід",
+      mt_burnout: "емоційне вигорання",
+      mt_stress: "стрес і стресостійкість",
+      mt_inter: "міжособистісні конфлікти (з іншими людьми)",
+      mt_intra: "внутрішньоособистісні конфлікти (із собою, невпевненість)",
+      mt_parents: "дитячо-батьківські стосунки",
+      mt_family: "подружні стосунки та сімейні кризи",
+      mt_career: "профорієнтація, вибір професійного шляху",
+      mt_teen: "підліток від 13 років (емоції, поведінка, навчання)",
+      mt_cognitive: "пізнавальна сфера: увага, пам’ять, мислення (діагностика та корекція)",
+      mt_personal: "особистісна сфера: впевненість у собі, самопізнання"
     },
     he: {
       __title: "סבטלנה וולודימיריבנה ויטופורנקו — פסיכולוגית מעשית, אודסה",
@@ -145,7 +237,7 @@
       cta_book_long: "לקביעת פגישה",
       cta_more: "למידע נוסף",
       hero_eyebrow: "פסיכולוגית מעשית · אודסה",
-      hero_name: "סבטלנה וולודימיריבנה ויטופורנקו",
+      hero_name: "סבטלנה וולודימיריבנה <em class='hero__surname'>ויטופורנקו</em>",
       hero_lead: "תמיכה פסיכולוגית לנוער מגיל 13, לצעירים ולמבוגרים. אני מלווה בהתמודדות עם חרדה ושחיקה, בפתרון משברים משפחתיים ואישיים ובמציאת הדרך האישית — במרחב בטוח של כבוד וקבלה.",
       hero_chip_exp: "שנות ניסיון",
       hero_chip_age: "מגיל 13 ומבוגרים",
@@ -217,8 +309,8 @@
       tl3_p: "עבודה על פי עקרונותיו של קרל רוג׳רס: כבוד, אחריות וזכות בחירה.",
       steps_eyebrow: "איך מתחילים",
       steps_title: "שלושה צעדים לפגישה הראשונה",
-      step1_t: "יוצרים קשר עם המרפאה",
-      step1_p: "מתקשרים או משאירים בקשה באתר מרפאת רופא המשפחה ובוחרים זמן נוח.",
+      step1_t: "מדברים או כותבים אליי",
+      step1_p: "התקשרו למספר \u200e+38 (096) 556-54-31\u200e, כתבו בטלגרם או בוואטסאפ, או מלאו את הטופס בעמוד קביעת התור — ונבחר יחד זמן נוח.",
       step2_t: "הפגישה הראשונה",
       step2_p: "נכיר, נדון בבקשתכם וביחד נגדיר את מתכונת התמיכה בהמשך.",
       step3_t: "תמיכה קבועה",
@@ -232,31 +324,126 @@
       faq3_q: "היכן מתקיימת הקבלה?",
       faq3_a: "אודסה, רח׳ האקדמאי קורוליוב 72א — מרפאת רופא המשפחה. שעות פעילות: שני–שישי 8:00–18:00, שבת 8:00–15:00.",
       faq4_q: "איך קובעים תור לייעוץ?",
-      faq4_a: "התקשרו למרפאה במספרים שמופיעים למטה, או השתמשו בקביעת התור באתר homedoctor.com.ua.",
+      faq4_a: "התקשרו למספר \u200e+38 (096) 556-54-31\u200e, כתבו בטלגרם או בוואטסאפ, או השתמשו בטופס בעמוד קביעת התור.",
       faq5_q: "האם קיים פורמט מקוון?",
       faq5_a: "ניתן לברר לגבי אפשרות של ייעוץ מקוון בעת קביעת התור במרפאה.",
       contact_eyebrow: "יצירת קשר",
       contact_title: "לקביעת פגישה",
-      contact_lead: "הקבלה מתקיימת במרפאת רופא המשפחה באודסה. קביעת התור — דרך המרפאה: בטלפון או באינטרנט.",
+      contact_lead: "הקבלה מתקיימת במרפאת רופא המשפחה באודסה. קביעת התור נעשית ישירות: בטלפון \u200e+38 (096) 556-54-31\u200e, בטלגרם או בוואטסאפ, או באמצעות הטופס בעמוד קביעת התור.",
       contact_addr_label: "כתובת",
       contact_addr: "אודסה, רח׳ האקדמאי קורוליוב 72א — מרפאת רופא המשפחה",
       contact_map: "פתיחה במפה",
       contact_hours_label: "שעות פעילות",
       contact_hours: "שני–שישי: 8:00–18:00 · שבת: 8:00–15:00",
-      contact_phone_label: "טלפוני המרפאה",
-      contact_cta_online: "קביעת תור ב־homedoctor.com.ua",
+      contact_phone_label: "טלפון לקביעת תור",
       contact_cta_call: "התקשרו עכשיו",
       contact_card_name: "סבטלנה וולודימיריבנה ויטופורנקו",
       contact_card_role: "פסיכולוגית · פסיכולוגית ילדים ונוער · ניסיון של יותר מ־20 שנה",
       contact_profile: "הפרופיל שלי ב־homedoctor.com.ua",
-      contact_card_note: "קביעת התור מתבצעת דרך מרפאת רופא המשפחה.",
+      contact_card_note: "קביעת התור נעשית ישירות: בטלפון \u200e+38 (096) 556-54-31\u200e, בטלגרם או בוואטסאפ, או באמצעות הטופס בעמוד קביעת התור.",
       footer_name: "סבטלנה וולודימיריבנה ויטופורנקו",
       footer_role: "פסיכולוגית מעשית · אודסה",
       footer_rights: "סבטלנה ויטופורנקו. כל הזכויות שמורות.",
       footer_source: "המידע על המטפלת — מתוך העמוד",
-      float_call: "התקשרו"
+      float_call: "התקשרו",
+      /* --- direct channels --- */
+      nav_booking: "קביעת תור",
+      channel_phone: "טלפון",
+      channel_telegram: "טלגרם",
+      channel_whatsapp: "וואטסאפ",
+      /* --- booking page (HE) --- */
+      __booking_title: "קביעת תור לייעוץ — סבטלנה ויטופורנקו, פסיכולוגית באודסה",
+      __booking_desc: "קביעת תור לייעוץ עם הפסיכולוגית המעשית סבטלנה ויטופורנקו: טלפון, טלגרם, וואטסאפ או טופס בעמוד קביעת התור. אודסה, רח׳ האקדמאי קורוליוב 72א.",
+      booking_eyebrow: "קשר אישי",
+      booking_title: "קביעת תור לייעוץ",
+      booking_lead: "שמחה שהגעתם עד לכאן. בחרו דרך נוחה: כתבו בטלגרם או בוואטסאפ, התקשרו — או ענו על כמה שאלות קצרות למטה כדי לקבל הודעה מוכנה לשליחה.",
+      btn_tg: "לכתוב בטלגרם",
+      btn_wa: "לכתוב בוואטסאפ",
+      btn_call: "להתקשר",
+      btn_quiz: "לבחור נושא ולהרכיב הודעה",
+      quiz_eyebrow: "ניסוח ההודעה",
+      quiz_title: "מה הנושא שמעסיק אתכם?",
+      quiz_sub: "שלוש שאלות קצרות — וקבלו נוסח מוכן לשליחה בטלגרם או בוואטסאפ, או לשיחה בטלפון.",
+      quiz_prog_1: "נושא",
+      quiz_prog_2: "למי",
+      quiz_prog_3: "קשר",
+      quiz_prog_4: "הודעה",
+      quiz_s1_title: "בחרו נושא",
+      quiz_s1_hint: "אפשר לבחור כמה נושאים. «רק ייעוץ» — אם לא בטוחים מאיפה להתחיל (אפשרות זו אינה משולבת עם נושאים אחרים).",
+      quiz_s1_error: "בחרו לפחות נושא אחד או «רק ייעוץ».",
+      quiz_t_just: "רק ייעוץ — לא בטוחים מאיפה להתחיל",
+      quiz_t_anxiety: "חרדה",
+      quiz_t_depression: "מצב דיכאוני, אדישות",
+      quiz_t_trauma: "חוויה טראומטית",
+      quiz_t_burnout: "שחיקה רגשית",
+      quiz_t_stress: "לחץ וחוסן נפשי",
+      quiz_t_inter: "קונפליקטים בין־אישיים (עם אנשים אחרים)",
+      quiz_t_intra: "קונפליקטים פנימיים (עם עצמי, חוסר ביטחון)",
+      quiz_t_parents: "יחסי הורים וילדים",
+      quiz_t_family: "יחסים זוגיים ומשברים משפחתיים",
+      quiz_t_career: "הכוונה מקצועית, בחירת מסלול מקצועי",
+      quiz_t_teen: "נער או נערה מגיל 13 (רגשות, התנהגות, לימודים)",
+      quiz_t_cognitive: "תחום קוגניטיבי: קשב, זיכרון, חשיבה (אבחון ותיקון)",
+      quiz_t_personal: "תחום אישיותי: ביטחון עצמי, הכרה עצמית",
+      quiz_s2_title: "למי מיועד הייעוץ?",
+      quiz_w_self: "עבור עצמי",
+      quiz_w_teen: "עבור נער או נערה מגיל 13",
+      quiz_w_family: "עבור זוג או משפחה",
+      quiz_s3_title: "איך נוח לכם ליצור קשר?",
+      quiz_ch_tg: "טלגרם",
+      quiz_ch_wa: "וואטסאפ",
+      quiz_ch_call: "שיחת טלפון",
+      quiz_name_label: "איך לפנות אליכם? (לא חובה)",
+      quiz_name_ph: "לדוגמה, אולנה",
+      quiz_next: "הלאה",
+      quiz_back: "חזרה",
+      quiz_build: "להרכיב הודעה",
+      quiz_result_title: "ההודעה שלכם",
+      quiz_result_sub: "בדקו את הנוסח ושלחו אותו באפליקציה הנוחה לכם, או העתיקו אותו.",
+      quiz_hint: "ייפתח צ׳אט עם הנוסח המוכן — נשאר רק ללחוץ «שלח».",
+      quiz_send_tg: "פתיחת טלגרם",
+      quiz_send_wa: "פתיחת וואטסאפ",
+      quiz_send_call: "להתקשר",
+      quiz_copy: "העתקת ההודעה",
+      quiz_copied: "הועתק!",
+      quiz_copy_fail: "לא הצלחנו להעתיק אוטומטית — סמנו את הטקסט בתיבה שלמעלה.",
+      quiz_badge_preferred: "הבחירה שלכם",
+      quiz_edit: "עריכת התשובות",
+      quiz_reset: "התחלה מחדש",
+      booking_contacts_title: "איך ליצור איתי קשר",
+      booking_contacts_lead: "טלפון, טלגרם וואטסאפ — הערוצים האישיים לקביעת תור. הקבלה מתקיימת במרפאת רופא המשפחה באודסה.",
+      msg_greeting: "שלום, סבטלנה וולודימיריבנה!",
+      msg_name: "שמי {name}.",
+      msg_intro: "אני רוצה לקבוע תור לייעוץ.",
+      msg_topics: "נושא: {topics}.",
+      msg_just: "ייעוץ כללי — אני רוצה להתייעץ מאיפה להתחיל",
+      msg_for: "הייעוץ עבור: {who}.",
+      msg_channel: "דרך התקשרות נוחה: {channel}.",
+      msg_closing: "מתי יהיה לכם נוח להיפגש?",
+      mw_self: "עצמי",
+      mw_teen: "נער או נערה מגיל 13",
+      mw_family: "זוג או משפחה",
+      mc_tg: "טלגרם",
+      mc_wa: "וואטסאפ",
+      mc_call: "שיחת טלפון",
+      mt_anxiety: "חרדה",
+      mt_depression: "מצב דיכאוני, אדישות",
+      mt_trauma: "חוויה טראומטית",
+      mt_burnout: "שחיקה רגשית",
+      mt_stress: "לחץ וחוסן נפשי",
+      mt_inter: "קונפליקטים בין־אישיים (עם אנשים אחרים)",
+      mt_intra: "קונפליקטים פנימיים (עם עצמי, חוסר ביטחון)",
+      mt_parents: "יחסי הורים וילדים",
+      mt_family: "יחסים זוגיים ומשברים משפחתיים",
+      mt_career: "הכוונה מקצועית, בחירת מסלול מקצועי",
+      mt_teen: "נער או נערה מגיל 13 (רגשות, התנהגות, לימודים)",
+      mt_cognitive: "תחום קוגניטיבי: קשב, זיכרון, חשיבה (אבחון ותיקון)",
+      mt_personal: "תחום אישיותי: ביטחון עצמי, הכרה עצמית"
     }
   };
+
+  // keys whose dictionary value contains safe inline markup (static, trusted strings)
+  var HTML_KEYS = { hero_name: true };
 
   function setLang(lang) {
     if (!I18N[lang]) lang = "uk";
@@ -264,12 +451,31 @@
     var html = document.documentElement;
     html.lang = lang === "he" ? "he" : "uk";
     html.dir = lang === "he" ? "rtl" : "ltr";
-    document.title = dict.__title;
-    var desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", dict.__desc);
+    var page = (document.body && document.body.getAttribute("data-page")) || "home";
+    if (page === "booking") {
+      document.title = dict.__booking_title || dict.__title;
+      var bdesc = document.querySelector('meta[name="description"]');
+      if (bdesc) bdesc.setAttribute("content", dict.__booking_desc || dict.__desc);
+    } else {
+      document.title = dict.__title;
+      var desc = document.querySelector('meta[name="description"]');
+      if (desc) desc.setAttribute("content", dict.__desc);
+    }
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
-      if (dict[key] !== undefined) el.textContent = dict[key];
+      if (dict[key] !== undefined) {
+        if (HTML_KEYS[key]) el.innerHTML = dict[key];
+        else el.textContent = dict[key];
+      }
+    });
+    // translatable attributes: placeholders, aria-labels
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+      var pkey = el.getAttribute("data-i18n-placeholder");
+      if (dict[pkey] !== undefined) el.setAttribute("placeholder", dict[pkey]);
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      var akey = el.getAttribute("data-i18n-aria");
+      if (dict[akey] !== undefined) el.setAttribute("aria-label", dict[akey]);
     });
     var heroImg = document.querySelector(".hero__arch img");
     if (heroImg && dict.hero_photo_alt) heroImg.alt = dict.hero_photo_alt;
@@ -284,7 +490,32 @@
       if (lang === "he") url.searchParams.set("lang", "he"); else url.searchParams.delete("lang");
       history.replaceState(null, "", url.toString());
     } catch (e) {}
+    // notify page-specific scripts (booking quiz, etc.)
+    try { document.dispatchEvent(new CustomEvent("site:langchange", { detail: { lang: lang } })); } catch (e) {}
   }
+
+  function getLang() {
+    return document.documentElement.lang === "he" ? "he" : "uk";
+  }
+
+  function getDict(lang) {
+    return I18N[lang] || I18N.uk;
+  }
+
+  // translate key with optional {placeholders}
+  function t(key, vars) {
+    var str = getDict(getLang())[key];
+    if (str === undefined) str = I18N.uk[key];
+    if (str === undefined) return "";
+    if (vars) {
+      str = str.replace(/\{(\w+)\}/g, function (m, name) {
+        return vars[name] !== undefined ? String(vars[name]) : m;
+      });
+    }
+    return str;
+  }
+
+  window.SvitlanaSite = { setLang: setLang, getLang: getLang, getDict: getDict, t: t };
 
   // initial language: ?lang=he > saved > uk (Ukrainian is the main version)
   var initial = "uk";
@@ -316,6 +547,13 @@
         burger.setAttribute("aria-expanded", "false");
       });
     });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && mobileNav.classList.contains("open")) {
+        mobileNav.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+        burger.focus();
+      }
+    });
   }
 
   // reveal on scroll
@@ -330,8 +568,10 @@
   document.querySelectorAll(".reveal").forEach(function (el) { revealObserver.observe(el); });
 
   // animated counters
+  var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   function animateCounter(el) {
     var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+    if (reduceMotion) { el.textContent = String(target); return; }
     var start = null, duration = 1100;
     function tick(ts) {
       if (!start) start = ts;
